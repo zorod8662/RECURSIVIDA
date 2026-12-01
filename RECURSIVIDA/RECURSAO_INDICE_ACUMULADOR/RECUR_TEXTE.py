@@ -38,4 +38,4 @@ if __name__ == "__main__":
     print("\n--- Com None e criação interna (seguro) ---")
     # Esperado: ['python']
     print("1ª chamada:", tags_seguro(["  Python "]))
-    print("2ª chamada:", tags_seguro(["  SQL "]))          # Esperado: ['sql']
+    print("2ª chamada:", tags_seguro(["  SQL "]))
