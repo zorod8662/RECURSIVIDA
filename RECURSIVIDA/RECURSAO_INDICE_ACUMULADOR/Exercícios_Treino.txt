@@ -1,0 +1,53 @@
+Nível Fácil
+Exercício 1 — Filtrar Nomes Curtos em uma Lista
+Objetivo: praticar índice (idx), acumulador de lista (acumulado) e inicialização segura com None.
+
+Cenário: um sistema de crachás quer separar apenas os nomes que têm até 5 caracteres (após remover espaços nas pontas com .strip()). Crie filtrar_nomes_curtos(nomes: list[str], idx: int = 0, acumulado: list[str] | None = None) -> list[str].
+
+Dados de teste:
+
+nomes = [] -> esperado: []
+
+nomes = ["  Ana ", "Gabriel", " Lua", "Fernando"] -> esperado: ["Ana", "Lua"]
+
+nomes = ["Marcos", "Beatriz"] -> esperado: []
+
+Exercício 2 — Contar Itens Válidos com Acumulador Numérico
+Objetivo: carregar um contador numérico (total) no acumulador em vez de somar na volta da pilha.
+
+Cenário: uma lista de temperaturas registradas em graus Celsius precisa informar quantas leituras ficaram acima de 30 graus. Crie contar_temperaturas_altas(temperaturas: list[float], idx: int = 0, total: int = 0) -> int.
+
+Dados de teste:
+
+temperaturas = [] -> esperado: 0
+
+temperaturas = [22.0, 30.0, 31.5, 28.4, 35.0] -> esperado: 2
+
+temperaturas = [18.0, 25.5, 29.9] -> esperado: 0
+
+Nível Médio
+Exercício 3 — Montar Dicionário de Frequência de Palavras
+Objetivo: usar um dicionário (dict) como acumulador (com inicialização segura via None) para contar ocorrências em uma sequência.
+
+Cenário: em um log de eventos, cada item representa o nome de uma ação executada. Crie contar_acoes(acoes: list[str], idx: int = 0, contagem: dict[str, int] | None = None) -> dict[str, int] que devolva um dicionário com a quantidade de vezes que cada ação aparece.
+
+Dados de teste:
+
+acoes = [] -> esperado: {}
+
+acoes = ["login", "buscar", "login", "logout", "login"] -> esperado: {"login": 3, "buscar": 1, "logout": 1}
+
+acoes = ["salvar", "salvar"] -> esperado: {"salvar": 2}
+
+Exercício 4 — Consolidar Compras Acima de um Valor Mínimo
+Objetivo: combinar filtro condicional, acumulador de lista e acumulador de soma em uma mesma passagem com índice.
+
+Cenário: você recebeu uma lista de valores de compras e quer descobrir a soma total apenas das compras que foram maiores ou iguais a 50.0. Crie somar_compras_relevantes(valores: list[float], minimo: float = 50.0, idx: int = 0, total: float = 0.0) -> float.
+
+Dados de teste:
+
+valores = [] -> esperado: 0.0
+
+valores = [20.0, 50.0, 15.5, 80.0, 49.9] -> esperado: 130.0
+
+valores = [10.0, 25.0, 30.0] -> esperado: 0.0
